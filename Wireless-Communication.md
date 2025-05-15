@@ -26,20 +26,20 @@ The **Pet Personality (PPY)** service is used for pets to exchange personality a
 ```
 typedef struct {
 
-	    pex_uuid_t id; // uint32
+	pex_uuid_t id;
 
-	    sprite_s sprite; // uint8
+	sprite_s sprite;
 
-	    main_scenes_e fav_scene; // uint8
-	    mod_weather_e fav_weather; // uint8
-	    mod_time_e fav_time; // uint8
-	    mod_temp_e fav_temp; // uint8
+	main_scenes_e fav_scene;
+	mod_weather_e fav_weather;
+	mod_time_e fav_time;
+	mod_temp_e fav_temp;
 
-	    foods_e fav_food; // uint8
-	    drinks_e fav_drink; // uint8
+	foods_e fav_food;
+	drinks_e fav_drink;
 
-	    uint16_t weights[PET_ATTR_NEG_MAX]; // uint16 * 9
-    } pet_personality_pkt_s;
+	uint16_t weights[PET_ATTR_NEG_MAX];
+} pet_personality_pkt_s;
 ```
 
 A PPY exchange is done on first connection. It is also used by the base to modify the pet's personality through the configurator.
