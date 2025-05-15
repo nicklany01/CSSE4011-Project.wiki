@@ -23,22 +23,22 @@ Service UUID 4A259CE4-4369-4153-AD28-B8D61B4F447A
 
 The **Pet Personality (PPY)** service is used for pets to exchange personality and state data such as its sprite, favourite food, preferred temperature, time of day, location, friendship status, etc.
 
-`typedef struct {
+`    typedef struct {
 
-	pex_uuid_t id; // uint32
+	    pex_uuid_t id; // uint32
 
-	sprite_s sprite; // uint8
+	    sprite_s sprite; // uint8
 
-	main_scenes_e fav_scene; // uint8
-	mod_weather_e fav_weather; // uint8
-	mod_time_e fav_time; // uint8
-	mod_temp_e fav_temp; // uint8
+	    main_scenes_e fav_scene; // uint8
+	    mod_weather_e fav_weather; // uint8
+	    mod_time_e fav_time; // uint8
+	    mod_temp_e fav_temp; // uint8
 
-	foods_e fav_food; // uint8
-	drinks_e fav_drink; // uint8
+	    foods_e fav_food; // uint8
+	    drinks_e fav_drink; // uint8
 
-	uint16_t weights[PET_ATTR_NEG_MAX]; // uint16 * 9
-} pet_personality_pkt_s;`
+	    uint16_t weights[PET_ATTR_NEG_MAX]; // uint16 * 9
+    } pet_personality_pkt_s;`
 
 A PPY exchange is done on first connection. It is also used by the base to modify the pet's personality through the configurator.
 
@@ -53,31 +53,31 @@ The **Pet Exchange (PEX)** service is used for pets to exchange their journal en
 
 The State characteristic is used for game state like its current mood, scene, weather, time, etc.
 
-`typedef struct {
+`    typedef struct {
 
-	main_scenes_e scene; // uint8
-	mod_weather_e scene_weather; // uint8
-	mod_mood_e scene_mood; // uint8
-	mod_time_e scene_time; // uint8
-	mod_temp_e scene_temp; // uint8
+	    main_scenes_e scene; // uint8
+	    mod_weather_e scene_weather; // uint8
+	    mod_mood_e scene_mood; // uint8
+	    mod_time_e scene_time; // uint8
+	    mod_temp_e scene_temp; // uint8
 
-	foods_e held_food; // uint8
-	drinks_e held_drink; // uint8
+	    foods_e held_food; // uint8
+	    drinks_e held_drink; // uint8
 
-} pet_exchange_state_pkt_s;`
+    } pet_exchange_state_pkt_s;`
 
 The Journal characteristic is for logged journal events.
-`typedef struct {
+`    typedef struct {
 
-	uint16_t time_stamp;
-	journal_event_e event; // uint8
+	    uint16_t time_stamp;
+	    journal_event_e event; // uint8
 
-} journal_entry_s;
+    } journal_entry_s;
 
-typedef struct {
+    typedef struct {
 
-	journal_entry_s journal[JOURNAL_MAX_ENTRIES];
-} pet_exchange_journal_pkt_s;`
+	    journal_entry_s journal[JOURNAL_MAX_ENTRIES];
+    } pet_exchange_journal_pkt_s;`
 
 A PEX message is sent on demand if the user intentionally syncs or attempts to view the other pet's journal.
 
