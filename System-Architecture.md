@@ -1,7 +1,40 @@
+# System Overview
 Detailed Block Diagram Here...
-
-System Integration Here...
-
-DIKW Pyramid Abstraction Here...
-
 Optional: show sensor interconnections, dataflow
+
+# System Integration
+Sensor Integration- What sensors are used? What type of data is required? How are the sensors integrated?
+
+# DIKW Pyramid abstraction
+## Data
+The raw data used in this project is sourced from a variety of different sensors and receivers: a light sensor, temperature sensor, accelerometer, and BLE (radio wave receiver). In using this variety of sensors and receivers, the following data is collected for use: 
+- Lux value
+- Temperature in Celsius
+- The x, y, and z axis acceleration values
+- BLE transmission data including signal strength and packets
+
+## Information
+Once the raw data is processed, more meaningful information is then produced from each of the raw inputs about the environment the pet node is currently in, being:
+- Light intensity level: This translates the continuous lux value into the discrete categories of ‘dark’, ‘normal’, and ‘bright’
+- Temperature level: The data from temperature sensors is used to categorise whether the environment the pet node is in can be considered ‘hot’, ‘cold’, or ‘normal’
+- Motion detection: This can be used to detect the orientation of the pet node (and programmatically update the M5 Core2 display to reflect this) and whether the movement can be considered ‘normal’ or ‘shaken’
+- Proximity: By making use of the signal strength from the BLE transmission data, the distance from one pet node to another can be interpreted
+- Communication: The packets from the BLE transmission are processed at the program-level to affect the state of the pet node i.e. update display, receive gifts, etc.
+
+## Knowledge
+With the now processed information available in the project, this can be synthesised into interpretations of the environment and relationships:
+- Pet mood: Through a weighted and processed combination of information from light intensity, temperature level, motion, and inter-pet proximity, the pet node derives and displays its current mood, including ‘upset’, ‘normal’, and ‘happy’
+- In addition to affecting the pet’s mood, specific levels from different information also impact how the pet presents itself
+  - The light intensity will impact whether the pet display is set to nighttime or daytime mode
+  - If the temperature is considered too extreme, the pet may display that it is hot or cold
+  - If the motion that the pet experiences is too sudden or violent, the pet may display that it is nauseous
+  - If the pet comes within close proximity of a friend or enemy, the pet will act either excitedly or angrily respectively
+- Received and processed information over BLE, the pet can see that other pets are close, or show that it has received gifts, etc.
+
+## Wisdom
+With the knowledge acquired from the system, the user is given an understanding of a pet’s current emotions, and it is then up to them how they act upon this, ideally working to improve the pet’s mood and behaviours for the future.
+The user is given an understanding of the pet’s emotions and can make educated choices on how to improve this, whether it be taking actions such as changing the temperature, ceasing motion, or interacting with other nearby pets.
+
+## Example scenario
+The pet is placed within a well-lit, cold environment with another friendly pet nearby and is then rapidly shaken. Once the data is collected and processed via a Kalman filter and data fusion, the program determines that it is daytime for the pet and that the pet is both ‘upset’ and ‘nauseous’ due to the rapid movement do so displays this accordingly. The user can then use this knowledge to take action in improving their pet’s mood by either ceasing the shaking of the device or by moving the pet to a warmer environment. Due to the proximity with another pet, the user also has the option to choose to visit or send a gift to the other pet in order to increase their friendship.  
+In summary, the project can be seen to contribute each of the four layers of the DIKW pyramid by collecting raw sensor data, processing and categorising this data into meaningful information, using this information to synthesise a pet’s mood, actions, and social interactions, and allowing a user to apply this knowledge in making decisions on how to best care for their pets and improve their mood or behaviour.
