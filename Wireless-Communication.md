@@ -21,16 +21,18 @@ Service UUID 4A259CE4-4369-4153-AD28-B8D61B4F447A
 * 4A259CE4-4770-4153-AD28-B8D61B4F447A - Pet Personality RX - Notify
 * 4A259CE4-4771-4153-AD28-B8D61B4F447A - Pet Personality TX - Write
 
-The **Pet Personality (PPY)** service is used for pets to exchange personality and state data such as its sprite, current mood, current location, favourite food, preferred temperature, time of day, location, friendship status, etc.
+The **Pet Personality (PPY)** service is used for pets to exchange personality and state data such as its sprite, favourite food, preferred temperature, time of day, location, friendship status, etc.
 
-A PPY exchange is done on first connection and event-based afterwards - e.g. if the pet's mood changes while connected.
+A PPY exchange is done on first connection.
 
 ### Pet Exchange Service
 Service UUID 4A259CE4-CAFE-4153-AD28-B8D61B4F447A
-* 4A259CE4-4772-4153-AD28-B8D61B4F447A - Pet Exchange RX - Notify
-* 4A259CE4-4773-4153-AD28-B8D61B4F447A - Pet Exchange TX - Write
+* 4A259CE4-4772-4153-AD28-B8D61B4F447A - Pet Exchange (State) RX - Notify
+* 4A259CE4-4773-4153-AD28-B8D61B4F447A - Pet Exchange (State) TX - Write
 
 The **Pet Exchange (PEX)** service is used for pets to exchange their journal entries. Visited places, mood changes, external sensor events, etc.
+
+The State characteristic is used for game state like its current mood, scene, weather, time, etc. The Journal characteristic is for logged journal events.
 
 A PEX message is sent on demand if the user intentionally syncs or attempts to view the other pet's journal.
 
