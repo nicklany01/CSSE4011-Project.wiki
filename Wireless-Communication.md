@@ -23,7 +23,7 @@ Service UUID 4A259CE4-4369-4153-AD28-B8D61B4F447A
 
 The **Pet Personality (PPY)** service is used for pets to exchange personality and state data such as its sprite, favourite food, preferred temperature, time of day, location, friendship status, etc.
 
-`
+`PEX logical structure:
     typedef struct {
 
 	    pex_uuid_t id; // uint32
