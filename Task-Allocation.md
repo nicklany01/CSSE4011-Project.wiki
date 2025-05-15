@@ -1,0 +1,1 @@
+Project Software/Hardware management. Develop a task allocation and timeline and use a novel way of visualising (e.g. Gantt or spiral chart)
