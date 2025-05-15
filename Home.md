@@ -1,16 +1,8 @@
-Welcome to the CSSE4011-Project wiki!
+# Lucina-Sienna
+Welcome to the Lucina-Sienna Project Wiki!
 
-Project Description Here...
+## Project Description
+This project creates an intelligent, virtual pet ecosystem that reacts dynamically to environmental conditions and user interactions. Each "pet node" consists of a screen-based pet avatar, which responds to ambient temperature, lighting conditions, and movement. The system uses a Kalman filter-based mood algorithm that fuses multiple sensor inputs to ensure a stable, realistic pet behavior - avoiding sudden mood swings.
 
-Sensors:
-temperature and light for mood
-acceleration - screen rotation and pet throws up and gets upset
-
-Non-trivial algorithm:
-Mood function - Data fusion/Kalman Filter. Smooths out mood so pet isn't bipolar, scales different factors
-
-Actuators:
-Speaker, music, pet sounds
-
-Non-trivial wireless networking:
-Gatt connection. pets connect to each other and sends their data and sprite to the other screen
+## Team
+This project is a proud collaboration between Nicholas Lany, Matthew Hoffman and Cameron Diaz
