@@ -29,6 +29,8 @@ A PPY exchange is done on first connection.
 Service UUID 4A259CE4-CAFE-4153-AD28-B8D61B4F447A
 * 4A259CE4-4772-4153-AD28-B8D61B4F447A - Pet Exchange (State) RX - Notify
 * 4A259CE4-4773-4153-AD28-B8D61B4F447A - Pet Exchange (State) TX - Write
+* 4A259CE4-4773-4153-AD28-B8D61B4F447A - Pet Exchange (Journal) RX - Notify
+* 4A259CE4-4774-4153-AD28-B8D61B4F447A - Pet Exchange (Journal) TX - Write
 
 The **Pet Exchange (PEX)** service is used for pets to exchange their journal entries. Visited places, mood changes, external sensor events, etc.
 
@@ -39,9 +41,9 @@ A PEX message is sent on demand if the user intentionally syncs or attempts to v
 ## Base (Server)
 ### Pet Wi-Fi Connection
 Service UUID 4A259CE4-FEED-4153-AD28-B8D61B4F447A
-* 4A259CE4-4774-4153-AD28-B8D61B4F447A - Pet WFC Weather - Read
-* 4A259CE4-4775-4153-AD28-B8D61B4F447A - Pet WFC Time - Read
-* 4A259CE4-4776-4153-AD28-B8D61B4F447A - Pet WFC Journal - Notify
+* 4A259CE4-4775-4153-AD28-B8D61B4F447A - Pet WFC Weather - Read
+* 4A259CE4-4776-4153-AD28-B8D61B4F447A - Pet WFC Time - Read
+* 4A259CE4-4777-4153-AD28-B8D61B4F447A - Pet WFC Journal - Notify
 
 The **Pet Wi-Fi Connection (WFC)** is used to bridge the Bluetooth Low Energy pet nodes to the world wide web. They can query the current weather (to update their own display), the current time and download the journals of other pets previously synced.
 
