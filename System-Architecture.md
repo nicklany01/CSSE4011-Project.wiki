@@ -1,6 +1,9 @@
 # System Overview
-Detailed Block Diagram Here...
-Optional: show sensor interconnections, dataflow
+The following diagram gives a high-level overview of the system architecture and the flow of data between key nodes.  
+Using a mix of Bluetooth and wired (serial) communication, pet characteristics, status, and events can be conveyed
+between the PC, central base node, and individual pet nodes.  
+
+<img src="images/diagram.jpg" alt="System Block Diagram" width="600">  
 
 # System Integration
 Sensor Integration- What sensors are used? What type of data is required? How are the sensors integrated?
