@@ -11,4 +11,4 @@ The mood affects the pet's actions, animations, and audio responses. For instanc
 A distinguishing feature of this system is its wireless, social behavior model. Each pet can interact with other nearby pets or a centralized base station. Communication is achieved using Bluetooth Low Energy (BLE), allowing pets to recognize when they are in close proximity and initiate social exchanges. During these interactions, pets exchange personality profiles, which include attributes like mood, temperament, preferences, and friendship status. They also send journal entries that log environmental changes, mood fluctuations, interactions, and significant events to the base station. These social exchanges influence each pet’s internal state, leading to friendship formation or sharing environmental experiences. The result is a fun and evolving network of virtual pets their social behaviors shaped by both their environment and their social circles.
 
 ## Team
-This project is a proud collaboration between Nicholas Lany, Matthew Hoffman and Cameron Diaz
+This project is a proud collaboration between Nicholas Lany, Matthew Hoffman and Cameron Woodley
