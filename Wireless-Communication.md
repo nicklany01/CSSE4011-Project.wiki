@@ -38,7 +38,7 @@ typedef struct {
     foods_e fav_food; // uint8
     drinks_e fav_drink; // uint8
 
-	uint16_t weights[PET_ATTR_NEG_MAX]; // uint16 * 9
+    uint16_t weights[PET_ATTR_NEG_MAX]; // uint16 * 9
 } pet_personality_pkt_s;
 ```
 
