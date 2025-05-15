@@ -1,5 +1,5 @@
 # Lucina-Sienna
-Welcome to the Lucina-Sienna Project Wiki!
+Mood-Aware Interactive Pet System with Sensor Fusion and Wireless Interactions
 
 ## Project Description
 Lucina-Sienna is a sensor-driven, emotionally responsive pet simulation system running on embedded devices. Each “pet node” is hosted on a Core2 microcontroller, equipped with environmental and motion sensors, a speaker, and a screen. The pet node continuously monitors ambient temperature, light, and acceleration, which influence the emotional “mood” state of the virtual pet. To ensure smooth, realistic behavioral changes, the system employs sensor fusion using a Kalman filter, avoiding erratic emotional shifts caused by noisy sensor data.
