@@ -21,17 +21,23 @@ Service UUID 4A259CE4-4369-4153-AD28-B8D61B4F447A
 * 4A259CE4-4770-4153-AD28-B8D61B4F447A - Pet Personality RX - Notify
 * 4A259CE4-4771-4153-AD28-B8D61B4F447A - Pet Personality TX - Write
 
+The **Pet Personality (PPY)** service is used for pets to exchange personality and state data such as its sprite, current mood, current location, favourite food, preferred temperature, time of day, location, friendship status, etc.
+
 ### Pet Exchange Service
 Service UUID 4A259CE4-CAFE-4153-AD28-B8D61B4F447A
 * 4A259CE4-4772-4153-AD28-B8D61B4F447A - Pet Exchange RX - Notify
 * 4A259CE4-4773-4153-AD28-B8D61B4F447A - Pet Exchange TX - Write
 
+The **Pet Exchange (PEX)** service is used for pets to exchange their journal entries. Visited places, mood changes, external sensor events, etc.
+
 ## Base (Server)
-### Pet WFC
+### Pet Wi-Fi Connection
 Service UUID 4A259CE4-FEED-4153-AD28-B8D61B4F447A
 * 4A259CE4-4774-4153-AD28-B8D61B4F447A - Pet WFC Weather - Read
 * 4A259CE4-4775-4153-AD28-B8D61B4F447A - Pet WFC Time - Read
 * 4A259CE4-4776-4153-AD28-B8D61B4F447A - Pet WFC Journal - Notify
+
+The **Pet Wi-Fi Connection (WFC)** is used to bridge the Bluetooth Low Energy pet nodes to the world wide web. They can query the current weather (to update their own display), the current time and download the journals of other pets previously synced.
 
 # Advertising
 'Pet' nodes emit a connectable advertisement containing the 128-bit **Pet Personality Service**. Pets build up a collection of other pets in their area based on this ID and the manufacturer ID 0x4369. They also advertise their 1m RSSI.
