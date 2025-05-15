@@ -23,12 +23,16 @@ Service UUID 4A259CE4-4369-4153-AD28-B8D61B4F447A
 
 The **Pet Personality (PPY)** service is used for pets to exchange personality and state data such as its sprite, current mood, current location, favourite food, preferred temperature, time of day, location, friendship status, etc.
 
+A PPY exchange is done on first connection and event-based afterwards - e.g. if the pet's mood changes while connected.
+
 ### Pet Exchange Service
 Service UUID 4A259CE4-CAFE-4153-AD28-B8D61B4F447A
 * 4A259CE4-4772-4153-AD28-B8D61B4F447A - Pet Exchange RX - Notify
 * 4A259CE4-4773-4153-AD28-B8D61B4F447A - Pet Exchange TX - Write
 
 The **Pet Exchange (PEX)** service is used for pets to exchange their journal entries. Visited places, mood changes, external sensor events, etc.
+
+A PEX message is sent on demand if the user intentionally syncs or attempts to view the other pet's journal.
 
 ## Base (Server)
 ### Pet Wi-Fi Connection
