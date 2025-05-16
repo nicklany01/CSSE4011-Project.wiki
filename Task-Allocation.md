@@ -1,5 +1,5 @@
 # Gantt Chart
-![Gantt Chart](images/gantt-chart.png)
+![gantt chart](https://github.com/user-attachments/assets/c1ff138f-1758-42c4-8878-92f7aabc4ca5)
 
 # Task Descriptions
 
@@ -32,6 +32,7 @@ Perform comprehensive system-level testing to verify functionality, identify bug
 
 #### Report Writing  
 Prepare the final written report detailing system design, implementation, testing, and results.
+
 
 #### Demo Prep  
 Develop and rehearse a demo that highlights the core features, system behavior, and user interaction flow.
