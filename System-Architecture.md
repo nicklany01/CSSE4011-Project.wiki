@@ -5,7 +5,12 @@ between the PC, central base node, and individual pet nodes.
 
 <img src="https://github.com/user-attachments/assets/36d7e4b5-ecfd-4d30-9a2d-2190b04331af" alt="System Block Diagram" width="600">  
 
-As seen from above, each pet node is responsible for collecting environment data via a variety of inputs. Because no one board as all the actuators and sensors required in order to singularly act as the pet node, this requires data to be shared across Bluetooth to the M5 Core2 (which acts as the central pet data processing point) where this is then collated, processed, and interpreted. Due to the availability of the required sensors, the Disco and Thunderboard will be used in addition to the M5 Core2 in order to act as the pet node.  
+
+As seen from above, each pet node is responsible for collecting environment data via a variety of inputs. Because no one board as all the actuators and sensors required in order to singularly act as the pet node, this requires data to be shared across Bluetooth to the M5 Core2 (which acts as the central pet data processing point) where this is then collated, filtered, and processed. Due to the availability of the required sensors, the Disco and Thunderboard will be used in addition to the M5 Core2 in order to act as the pet node. Inter-pet communication also happens via Bluetooth and is required in order to determine one pet's proximity to another as well as correctly sync or pass along social interactions such as gift-giving or visits.  
+
+The base node communicates two-way with both the pet nodes and PC. When communicating with the pet nodes, it can receive updates about pet statuses and events via Bluetooth referred to as 'pet journal entries' as well as send updated pet configurations or social interactions to the intended node.  
+
+The PC acts as an interface point where users can view pet statuses, update pet characteristics, perform social actions, and view pet journals. This information is communicated with the base node through JSON outputs over serial.
 
 # System Integration
 Sensor Integration- What sensors are used? What type of data is required? How are the sensors integrated?
