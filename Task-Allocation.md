@@ -1,5 +1,5 @@
 # Gantt Chart
-![Gantt Chart](/CSSE4011-Project/images/gantt-chart.png)
+![Gantt Chart](images/gantt-chart.png)
 
 # Task Descriptions
 
