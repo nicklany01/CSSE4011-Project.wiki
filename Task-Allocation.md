@@ -4,8 +4,8 @@ Project Software/Hardware management. Develop a task allocation and timeline and
 | Task                              | Assigned To | Duration | Dependencies                                |
 |-----------------------------------|-------------|----------|---------------------------------------------|
 | Sensor Integration                | Cameron     | 2 days   | -                                           |
-| BLE Comms Setup (Pet to Base)     | X           | 2 days   | -                                           |
-| BLE Comms Setup (Pet to Pet)      | X           | 2 days   | -                                           |
+| BLE Comms Setup (Pet to Base)     | Matt        | 2 days   | -                                           |
+| BLE Comms Setup (Pet to Pet)      | Matt        | 2 days   | -                                           |
 | Mood Kalman Filter                | Nick        | 2 days   | Sensor Integration                          |
 | Audio (Music and Pet Sounds)      | Nick        | 2 days   | -                                           |
 | Pet GUI Display on M5Core         | Matt        | 2 days   | -                                           |
