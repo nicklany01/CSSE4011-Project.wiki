@@ -13,6 +13,8 @@ The factors in the scene combine with the pet's personality to create its mood. 
 
 Moods are denoted by a sprite change on the character to reflect its feelings.
 
+![](https://hoff.industries/images/sienna.jpg)
+
 # Locations
 There are 5 locations in the game where the pet can hang out. They are:
 * Meadow
@@ -31,7 +33,8 @@ With plenty of flash to spare, 'night' variants of the locations can be easily i
 # Journal
 The pet keeps a journal about its day. The existing journal events are defined as:
 
-`typedef enum {
+`
+typedef enum {
 
     /* === STATE BASED === */
     JOURNAL_EVT_WAKE, // woke up
@@ -57,6 +60,7 @@ The pet keeps a journal about its day. The existing journal events are defined a
     JOURNAL_EVT_VISIT, // visited someone
     JOURNAL_EVT_PROX_FRIEND, // came near friend
     JOURNAL_EVT_PROX_ENEMY, // came near enemy
-} journal_event_e;`
+} journal_event_e;
+`
 
 Journals can be synced between pets when they connect so the users can view information about the other's pet. They can also be sunk? to a base node.
