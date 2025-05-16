@@ -31,7 +31,8 @@ With plenty of flash to spare, 'night' variants of the locations can be easily i
 # Items
 Pets can hold food or drinks. Their favourite food and drink is part of their personality. The food and drinks that are available are:
 
-`typedef enum {
+```
+typedef enum {
 
     FOOD_NONE, // keep me first
 
@@ -62,14 +63,15 @@ typedef enum {
     DRINK_BEER,
 
     DRINK_MAX // keep me last
-} drinks_e;`
+} drinks_e;
+```
 
 # Interactions
 
 # Journal
 The pet keeps a journal about its day. The existing journal events are defined as:
 
-`
+```
 typedef enum {
 
     /* === STATE BASED === */
@@ -97,6 +99,6 @@ typedef enum {
     JOURNAL_EVT_PROX_FRIEND, // came near friend
     JOURNAL_EVT_PROX_ENEMY, // came near enemy
 } journal_event_e;
-`
+```
 
 Journals can be synced between pets when they connect so the users can view information about the other's pet. They can also be sunk? to a base node.
