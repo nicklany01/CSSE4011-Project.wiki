@@ -1,5 +1,5 @@
 # Gantt Chart
-![](images/gantt-chart.png)
+![Gantt Chart](images/gantt-chart.png)
 
 # Task Descriptions
 
