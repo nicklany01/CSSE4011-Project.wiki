@@ -29,15 +29,20 @@ The pet node, specifically the M5 Core2, will make use of weighted data fusion b
 Other trivial algorithms will be used to animate a pet's immediate reaction to stimuli such as temperature ('hot', 'cold', or 'normal'), motion ('nauseous' or 'normal'), and light ('nighttime' or 'daytime').
 
 ### Communication
+Any pet node communication will occur via Bluetooth using specific protocols for pet-to-pet or pet-to-base. This is because the information that pet's exchange between each other and the base node vary in how the received information must be handled. See [Wireless Communication](https://github.com/nicklany01/CSSE4011-Project/wiki/Wireless-Communication) for more details.
 
 ## Base node
 ### Communication
+Like the pet nodes, the base node will need to be able to send and receive information via Bluetooth in order to communicate with each pet node. Essentially, it will act as a relay point between changes in the configuration data from the GUI for a specific pet or updates in events in status of a pet with its journal. Any information coming from pet nodes will be received over Bluetooth with this information either being passed on to another pet via Bluetooth or to the PC via JSON formatted output to the serial. Information coming from the PC will likewise occur over serial using JSON in order to communicate any configuration changes to the pet node.
 
 ## PC
-### Pet GUI
+The PC will act as a central control point for updating pet configurations and characteristics as well as viewing events and status changes of any pet in the network. These actions will be performed through a dedicated GUI.
+
+### Pet Configuration
+This aspect of the GUI will be used to select and edit the configurations of any specific pet. It will allow characteristics such as favourite food, favourite temperature, favourite location, background, and pet type to be configured. Once these changes are saved, the updated configuration is sent over serial to the base node in order to be communicated with the pet.
 
 ### Pet journal
-
+The pet journal will allow a user to access a log of updates in a pet's mood, events, friendships, and social interactions. Each pet will have their own dedicated journal which records this information, essentially providing a live view of the network state and any detected interactions.
 
 # DIKW Pyramid abstraction
 <img src="https://github.com/user-attachments/assets/b3fa9968-547a-475b-923b-fdb74419c577" alt="DIKW Pyramid" width="400">  
