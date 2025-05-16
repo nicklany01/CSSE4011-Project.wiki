@@ -3,12 +3,16 @@ The following diagram gives a high-level overview of the system architecture and
 Using a mix of Bluetooth and wired (serial) communication, pet characteristics, status, and events can be conveyed
 between the PC, central base node, and individual pet nodes.  
 
-<img src="images/diagram.jpg" alt="System Block Diagram" width="600">  
+<img src="https://github.com/user-attachments/assets/36d7e4b5-ecfd-4d30-9a2d-2190b04331af" alt="System Block Diagram" width="600">  
+
+As seen from above, each pet node is responsible for collecting environment data via a variety of inputs. Because no one board as all the actuators and sensors required in order to singularly act as the pet node, this requires data to be shared across Bluetooth to the M5 Core2 (which acts as the central pet data processing point) where this is then collated, processed, and interpreted. Due to the availability of the required sensors, the Disco and Thunderboard will be used in addition to the M5 Core2 in order to act as the pet node.  
 
 # System Integration
 Sensor Integration- What sensors are used? What type of data is required? How are the sensors integrated?
 
 # DIKW Pyramid abstraction
+<img src="https://github.com/user-attachments/assets/b3fa9968-547a-475b-923b-fdb74419c577" alt="DIKW Pyramid" width="400">  
+
 ## Data
 The raw data used in this project is sourced from a variety of different sensors and receivers: a light sensor, temperature sensor, accelerometer, and BLE (radio wave receiver). In using this variety of sensors and receivers, the following data is collected for use: 
 - Lux value
@@ -40,4 +44,5 @@ The user is given an understanding of the pet’s emotions and can make educated
 
 ## Example scenario
 The pet is placed within a well-lit, cold environment with another friendly pet nearby and is then rapidly shaken. Once the data is collected and processed via a Kalman filter and data fusion, the program determines that it is daytime for the pet and that the pet is both ‘upset’ and ‘nauseous’ due to the rapid movement do so displays this accordingly. The user can then use this knowledge to take action in improving their pet’s mood by either ceasing the shaking of the device or by moving the pet to a warmer environment. Due to the proximity with another pet, the user also has the option to choose to visit or send a gift to the other pet in order to increase their friendship.  
+
 In summary, the project can be seen to contribute each of the four layers of the DIKW pyramid by collecting raw sensor data, processing and categorising this data into meaningful information, using this information to synthesise a pet’s mood, actions, and social interactions, and allowing a user to apply this knowledge in making decisions on how to best care for their pets and improve their mood or behaviour.
