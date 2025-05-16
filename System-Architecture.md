@@ -3,8 +3,7 @@ The following diagram gives a high-level overview of the system architecture and
 Using a mix of Bluetooth and wired (serial) communication, pet characteristics, status, and events can be conveyed
 between the PC, central base node, and individual pet nodes.  
 
-<img src="https://github.com/user-attachments/assets/36d7e4b5-ecfd-4d30-9a2d-2190b04331af" alt="System Block Diagram" width="600">  
-
+<img src="https://github.com/user-attachments/assets/16d40ac8-5966-406a-9509-2feefab2da0d" alt="System Block Diagram" width="600">  
 
 As seen from above, each pet node is responsible for collecting environment data via a variety of inputs. Because no one board as all the actuators and sensors required in order to singularly act as the pet node, this requires data to be shared across Bluetooth to the M5 Core2 (which acts as the central pet data processing point) where this is then collated, filtered, and processed. Due to the availability of the required sensors, the Disco and Thunderboard will be used in addition to the M5 Core2 in order to act as the pet node. Inter-pet communication also happens via Bluetooth and is required in order to determine one pet's proximity to another as well as correctly sync or pass along social interactions such as gift-giving or visits.  
 
@@ -25,7 +24,9 @@ The PC acts as an interface point where users can view pet statuses, update pet 
 | Thunderboard SLTB004A | Light sensor       | Ambient light intensity of the environment in lux | Available onboard with data then being sent across to the M5 Core2 for processing. Light intensity determines whether a pet experiences 'nighttime' or 'daytime' |
 
 ### Algorithms
-The pet node, specifically the M5 Core2, will make use of weighted data fusion by using a Kalman filter to both prevent erratic changes in a pet's mood as well as control what environmental changes more quickly impact a pet's mood.
+The pet node, specifically the M5 Core2, will make use of weighted data fusion by using a Kalman filter to both prevent erratic changes in a pet's mood as well as control what environmental changes more quickly impact it. The Kalman filter will take in data from a temperature sensor, accelerometer, and RSSI values from nearby pets which will help determine whether the pet is 'upset', 'normal', or 'happy'.
+
+Other trivial algorithms will be used to animate a pet's immediate reaction to stimuli such as temperature ('hot', 'cold', or 'normal'), motion ('nauseous' or 'normal'), and light ('nighttime' or 'daytime').
 
 ### Communication
 
