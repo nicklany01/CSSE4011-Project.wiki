@@ -94,6 +94,8 @@ typedef struct {
 
 A PEX message is sent on demand if the user intentionally syncs or attempts to view the other pet's journal.
 
+![](https://hoff.industries/images/pex_journal.png)
+
 ## Base (Server)
 ### Pet Wi-Fi Connection
 Service UUID 4A259CE4-FEED-4153-AD28-B8D61B4F447A
