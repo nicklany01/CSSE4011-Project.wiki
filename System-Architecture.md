@@ -13,7 +13,30 @@ The base node communicates two-way with both the pet nodes and PC. When communic
 The PC acts as an interface point where users can view pet statuses, update pet characteristics, perform social actions, and view pet journals. This information is communicated with the base node through JSON outputs over serial.
 
 # System Integration
-Sensor Integration- What sensors are used? What type of data is required? How are the sensors integrated?
+## Pet node
+### Sensors, Actuators, and Components
+| Board                 | Component        | Data Required        | Integration        | 
+| --------------------- | ---------------- | -------------------- | ------------------ |
+| M5 Core2              | IPS LCD Screen   | Bitmaps of the pet images (including mood states) and backgrounds | Dedicated pet and backgrounds preloaded with pet visits stream over Bluetooth |
+|                       | Speaker          | Frequency data for background music | Preloaded onto devices |
+|                       | RTC              | Current formatted time (YYYY-MM-DD HH:mm:ss) | Used in order to log pet journal entries and timestamp Bluetooth communications |
+| Disco B-L475E-IOT01A  | Temperature sensor | Reads the ambient temperature of the surrounding environment in degrees Celsius | This sensor is available onboard and so the data will be read here and then sent across to a pet node's corresponding M5 Core2 via Bluetooth. Based on a pet's characteristics, this will impact a pet's mood as well as determine if a pet is 'hot', 'cold', or 'normal' |
+|                       | Accelerometer      | The x, y, and z axis acceleration data | Available onboard and will be transferred to the corresponding M5 Core2 via Bluetooth. The data must allow device orientation to be determined as well as whether it is being shaken as this can make a pet 'nauseous' |
+| Thunderboard SLTB004A | Light sensor       | Ambient light intensity of the environment in lux | Available onboard with data then being sent across to the M5 Core2 for processing. Light intensity determines whether a pet experiences 'nighttime' or 'daytime' |
+
+### Algorithms
+The pet node, specifically the M5 Core2, will make use of weighted data fusion by using a Kalman filter to both prevent erratic changes in a pet's mood as well as control what environmental changes more quickly impact a pet's mood.
+
+### Communication
+
+## Base node
+### Communication
+
+## PC
+### Pet GUI
+
+### Pet journal
+
 
 # DIKW Pyramid abstraction
 <img src="https://github.com/user-attachments/assets/b3fa9968-547a-475b-923b-fdb74419c577" alt="DIKW Pyramid" width="400">  
