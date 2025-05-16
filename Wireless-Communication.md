@@ -42,8 +42,13 @@ typedef struct {
 } pet_personality_pkt_s;
 ```
 
-A PPY exchange is done on first connection. It is also used by the base to modify the pet's personality through the configurator.
+A PPY exchange is done on first connection.
+
 ![](https://hoff.industries/images/ppy_exchange.png)
+
+It is also used by the base to modify the pet's personality through the configurator.
+
+![](https://hoff.industries/images/ppy_update.png)
 
 ### Pet Exchange Service
 Service UUID 4A259CE4-CAFE-4153-AD28-B8D61B4F447A
