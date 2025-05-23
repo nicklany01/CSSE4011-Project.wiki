@@ -9,7 +9,7 @@
 | 5. Pet Journal: GUI Dashboard | Dashboard logs pet environmental history, mood, and interactions. | Real-time updates with user-friendly visualization of logs and behaviors. |
 
 # Technologies used
-- Sensors: Temperature, Light, Accelerometer
+- Sensors: Accelerometer and Noise
 - Actuators: Speaker (audio feedback), Display (sprite/avatar rendering)
 - Wireless Communication: Bluetooth GATT (peer-to-peer data sharing)
 - Algorithm: Kalman Filter for mood smoothing, Data Fusion
